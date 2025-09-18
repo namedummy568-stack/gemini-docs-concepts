@@ -1,0 +1,1 @@
+This document will explain the basics of cloud computing.
